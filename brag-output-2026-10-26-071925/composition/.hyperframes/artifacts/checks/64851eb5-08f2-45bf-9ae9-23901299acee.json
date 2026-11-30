@@ -1,0 +1,1890 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 4,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 8.875,
+        "selector": "#s3-p2 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 131.76,
+          "top": 219.5,
+          "right": 470.3,
+          "bottom": 245.5,
+          "width": 338.54,
+          "height": 26
+        },
+        "containerSelector": "#s3-p3 > div:nth-of-type(1)",
+        "text": "wrenstreetpottery.example/team",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 131.76,
+          "y": 219.5,
+          "width": 338.54,
+          "height": 26
+        },
+        "firstSeen": 8.875,
+        "lastSeen": 8.875,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.875
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 8.875,
+        "selector": "#s3-p2 > div:nth-of-type(2) > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.76,
+          "top": 310,
+          "right": 593.33,
+          "bottom": 366,
+          "width": 431.57,
+          "height": 56
+        },
+        "containerSelector": "#s3-p3 > div:nth-of-type(2) > div:nth-of-type(1)",
+        "text": "Wren Street Pottery",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 161.76,
+          "y": 310,
+          "width": 431.57,
+          "height": 56
+        },
+        "firstSeen": 8.875,
+        "lastSeen": 8.875,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.875
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 8.875,
+        "selector": "#s3-p2 > div:nth-of-type(2) > div:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.76,
+          "top": 388,
+          "right": 736.37,
+          "bottom": 422,
+          "width": 574.61,
+          "height": 34
+        },
+        "containerSelector": "#s3-p3 > div:nth-of-type(2) > div:nth-of-type(2)",
+        "text": "Classes, commissions and open kiln nights.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 161.76,
+          "y": 388,
+          "width": 574.61,
+          "height": 34
+        },
+        "firstSeen": 8.875,
+        "lastSeen": 8.875,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.875
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 8.875,
+        "selector": "#s3-p2 > div:nth-of-type(2) > div:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 187.76,
+          "top": 438,
+          "right": 602.34,
+          "bottom": 473,
+          "width": 414.58,
+          "height": 35
+        },
+        "containerSelector": "#s3-p3 > div:nth-of-type(2) > div:nth-of-type(3)",
+        "text": "classes@wrenstreet.example",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 187.76,
+          "y": 438,
+          "width": 414.58,
+          "height": 35
+        },
+        "firstSeen": 8.875,
+        "lastSeen": 8.875,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.875
+        ]
+      }
+    ],
+    "duration": 20,
+    "samples": [
+      1.111,
+      3.333,
+      5.556,
+      7.778,
+      10,
+      12.222,
+      14.444,
+      16.667,
+      18.889
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.111,
+      5.556,
+      10,
+      14.444,
+      18.889
+    ],
+    "checked": 168,
+    "passed": 168
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 26,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 23 text elements stay under it for 0.5 s or more, the smallest \"bakery contact email\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "bakery contact email",
+        "selector": "div.s1-query",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 380.86,
+          "y": 130.83,
+          "width": 236.09,
+          "height": 28.91
+        },
+        "time": 0.25,
+        "times": [
+          0.25,
+          0.375,
+          0.375,
+          0.375,
+          0.375,
+          0.375,
+          0.375,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.625,
+          0.625,
+          0.625,
+          0.625,
+          0.625,
+          0.625
+        ],
+        "fontPx": 23.92,
+        "floorPx": 28,
+        "seconds": 3.375,
+        "elements": [
+          {
+            "selector": "div.s1-query",
+            "text": "bakery contact email",
+            "fontPx": 23.92,
+            "time": 0.25,
+            "seconds": 3.375
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "larkspurbakery.example › contact",
+            "fontPx": 23.98,
+            "time": 0.375,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "ryehouse.example › about",
+            "fontPx": 24,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "crumbandco.example › visit",
+            "fontPx": 24,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "northgateloaves.example › contact",
+            "fontPx": 24,
+            "time": 0.625,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Visit us on Mill Street. : · Open daily from 7am.",
+            "fontPx": 25.98,
+            "time": 0.375,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(1) > div:nth-of-type(3) > b:nth-of-type(1)",
+            "text": "Email",
+            "fontPx": 25.98,
+            "time": 0.375,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "hello@larkspur",
+            "fontPx": 25.98,
+            "time": 0.375,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "bakery",
+            "fontPx": 25.98,
+            "time": 0.375,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(2)",
+            "text": ".example",
+            "fontPx": 25.98,
+            "time": 0.375,
+            "seconds": 3.25
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "Wholesale and orders: · Call ahead for cakes.",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "orders@ryehouse",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "bakery",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(2)",
+            "text": ".example",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(3) > div:nth-of-type(3)",
+            "text": "Questions? · Gluten free on Fridays.",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "bakery",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "@crumbandco",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(2)",
+            "text": ".example",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(4) > div:nth-of-type(3)",
+            "text": ": · Collection from the side door.",
+            "fontPx": 26,
+            "time": 0.625,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(4) > div:nth-of-type(3) > b:nth-of-type(1)",
+            "text": "Contact",
+            "fontPx": 26,
+            "time": 0.625,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(4) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "northgate",
+            "fontPx": 26,
+            "time": 0.625,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(4) > div:nth-of-type(3) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "bakery",
+            "fontPx": 26,
+            "time": 0.625,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s1-results > div:nth-of-type(4) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "@mail.example",
+            "fontPx": 26,
+            "time": 0.625,
+            "seconds": 3
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Visit us on Mill Street. : · Open daily from 7am. Email h...\" (14 words) is on screen 3.20 s (±0.01 s), under its 3.53 s floor: hold it about 0.5 s + 0.3 s a word (4.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Visit us on Mill Street. : · Open daily from 7am. Email hello@larkspur bakery .example",
+        "selector": "div.s1-results > div:nth-of-type(1) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 280.48,
+          "y": 298.61,
+          "width": 1057.65,
+          "height": 30.980000000000018
+        },
+        "time": 0.367,
+        "words": 14,
+        "seconds": 3.203,
+        "floorSeconds": 3.525
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 26 text elements stay under it for 0.5 s or more, the smallest \"9\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "9",
+        "selector": "#s2-badge",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 1275.64,
+          "y": 143.13,
+          "width": 14.7,
+          "height": 26.74
+        },
+        "time": 5.875,
+        "times": [
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          3.75,
+          4.375,
+          4.375,
+          4.375,
+          5.875,
+          6
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 1.5,
+        "elements": [
+          {
+            "selector": "#s2-badge",
+            "text": "9",
+            "fontPx": 22,
+            "time": 5.875,
+            "seconds": 1.5
+          },
+          {
+            "selector": "div.s2-query",
+            "text": "bakery contact email",
+            "fontPx": 24,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "larkspurbakery.example › contact",
+            "fontPx": 24,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "ryehouse.example › about",
+            "fontPx": 24,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "crumbandco.example › visit",
+            "fontPx": 24,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(4) > div:nth-of-type(1)",
+            "text": "northgateloaves.example › contact",
+            "fontPx": 24,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-app",
+            "text": "Outreach Personalizer",
+            "fontPx": 24,
+            "time": 4.375,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Visit us on Mill Street. Email: · Open daily from 7am.",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "hello@larkspur",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "bakery",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(2)",
+            "text": ".example",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "Wholesale and orders: · Call ahead for cakes.",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "orders@ryehouse",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "bakery",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(2)",
+            "text": ".example",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(3) > div:nth-of-type(3)",
+            "text": "Questions? · Gluten free on Fridays.",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "bakery",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "@crumbandco",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(3) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(2)",
+            "text": ".example",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(4) > div:nth-of-type(3)",
+            "text": "Contact: · Collection from the side door.",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(4) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "northgate",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(4) > div:nth-of-type(3) > span:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "bakery",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-results > div:nth-of-type(4) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "@mail.example",
+            "fontPx": 26,
+            "time": 3.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.s2-sheet-count",
+            "text": "of 200 emails",
+            "fontPx": 26,
+            "time": 4.375,
+            "seconds": 3
+          },
+          {
+            "selector": "#s2-count",
+            "text": "0",
+            "fontPx": 26,
+            "time": 4.375,
+            "seconds": 3
+          },
+          {
+            "selector": "div.s2-banner-body",
+            "text": "9 found on \"bakery contact email\".",
+            "fontPx": 26,
+            "time": 6,
+            "seconds": 1.375
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"9 found on \"bakery contact email\".\" (6 words) is on screen 1.37 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "9 found on \"bakery contact email\".",
+        "selector": "div.s2-banner-body",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s2.html",
+        "bbox": {
+          "x": 1401,
+          "y": 321.96,
+          "width": 336.3800000000001,
+          "height": 67.38999999999999
+        },
+        "time": 5.906,
+        "words": 6,
+        "seconds": 1.367,
+        "floorSeconds": 1.725
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Wedding and event flowers, delivered across the bay.\" (8 words) is on screen 0.80 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Wedding and event flowers, delivered across the bay.",
+        "selector": "#s3-p1 > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 176,
+          "y": 388,
+          "width": 707.94,
+          "height": 34
+        },
+        "time": 7.406,
+        "words": 8,
+        "seconds": 0.797,
+        "floorSeconds": 2.175
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"studio@harbourflorists.example\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "studio@harbourflorists.example",
+        "selector": "#s3-p1 > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 202,
+          "y": 438,
+          "width": 453.6700000000001,
+          "height": 35
+        },
+        "time": 7.406,
+        "words": 3,
+        "seconds": 0.797,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"events@harbourflorists.example\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "events@harbourflorists.example",
+        "selector": "#s3-p1 > div:nth-of-type(2) > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 202,
+          "y": 485,
+          "width": 460.3299999999999,
+          "height": 35
+        },
+        "time": 7.406,
+        "words": 3,
+        "seconds": 0.797,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 7 text elements stay under it for 0.5 s or more, the smallest \"harbourflorists.example/contact\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "harbourflorists.example/contact",
+        "selector": "#s3-p1 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 146,
+          "y": 219.5,
+          "width": 333.03,
+          "height": 26
+        },
+        "time": 7.5,
+        "times": [
+          7.375,
+          7.5,
+          7.5,
+          8.25,
+          9,
+          9.75,
+          10.5
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 0.75,
+        "elements": [
+          {
+            "selector": "#s3-p1 > div:nth-of-type(1)",
+            "text": "harbourflorists.example/contact",
+            "fontPx": 22,
+            "time": 7.5,
+            "seconds": 0.75
+          },
+          {
+            "selector": "#s3-p2 > div:nth-of-type(1)",
+            "text": "wrenstreetpottery.example/team",
+            "fontPx": 22,
+            "time": 8.25,
+            "seconds": 0.75
+          },
+          {
+            "selector": "#s3-p3 > div:nth-of-type(1)",
+            "text": "oakandember.example/contact",
+            "fontPx": 22,
+            "time": 9,
+            "seconds": 0.75
+          },
+          {
+            "selector": "#s3-p4 > div:nth-of-type(1)",
+            "text": "tidewellbooks.example/about",
+            "fontPx": 22,
+            "time": 9.75,
+            "seconds": 2
+          },
+          {
+            "selector": "div.s3-file-meta",
+            "text": "200 emails",
+            "fontPx": 22.91,
+            "time": 10.5,
+            "seconds": 1.25
+          },
+          {
+            "selector": "div.s3-state",
+            "text": "Automatic collection is on",
+            "fontPx": 24,
+            "time": 7.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.s3-folder-bar",
+            "text": "Downloads Outreach Personalizer",
+            "fontPx": 26,
+            "time": 7.5,
+            "seconds": 4.25
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Wren Street Pottery\" (3 words) is on screen 0.83 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Wren Street Pottery",
+        "selector": "#s3-p2 > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 182.41,
+          "y": 310,
+          "width": 431.56000000000006,
+          "height": 56
+        },
+        "time": 8.141,
+        "words": 3,
+        "seconds": 0.828,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Classes, commissions and open kiln nights.\" (6 words) is on screen 0.83 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Classes, commissions and open kiln nights.",
+        "selector": "#s3-p2 > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 182.41,
+          "y": 388,
+          "width": 574.61,
+          "height": 34
+        },
+        "time": 8.141,
+        "words": 6,
+        "seconds": 0.828,
+        "floorSeconds": 1.725
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"classes@wrenstreet.example\" (3 words) is on screen 0.83 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "classes@wrenstreet.example",
+        "selector": "#s3-p2 > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 208.41,
+          "y": 438,
+          "width": 414.58000000000004,
+          "height": 35
+        },
+        "time": 8.141,
+        "words": 3,
+        "seconds": 0.828,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"mara@wrenstreet.example\" (3 words) is on screen 0.83 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "mara@wrenstreet.example",
+        "selector": "#s3-p2 > div:nth-of-type(2) > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 208.41,
+          "y": 485,
+          "width": 379.1700000000001,
+          "height": 35
+        },
+        "time": 8.141,
+        "words": 3,
+        "seconds": 0.828,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Oak and Ember Joinery\" (4 words) is on screen 0.80 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Oak and Ember Joinery",
+        "selector": "#s3-p3 > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 179.67,
+          "y": 310,
+          "width": 507.33000000000004,
+          "height": 56
+        },
+        "time": 8.906,
+        "words": 4,
+        "seconds": 0.797,
+        "floorSeconds": 1.275
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Fitted kitchens, staircases and repairs.\" (5 words) is on screen 0.80 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Fitted kitchens, staircases and repairs.",
+        "selector": "#s3-p3 > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 179.67,
+          "y": 388,
+          "width": 509.28,
+          "height": 34
+        },
+        "time": 8.906,
+        "words": 5,
+        "seconds": 0.797,
+        "floorSeconds": 1.5
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"workshop@oakandember.example\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "workshop@oakandember.example",
+        "selector": "#s3-p3 > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s3.html",
+        "bbox": {
+          "x": 205.67,
+          "y": 438,
+          "width": 488.1,
+          "height": 35
+        },
+        "time": 8.906,
+        "words": 3,
+        "seconds": 0.797,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 89 text elements stay under it for 0.5 s or more, the smallest \"What do you want to say?\" at 25 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "What do you want to say?",
+        "selector": "#s4-composer > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 153,
+          "y": 335.65,
+          "width": 310.28,
+          "height": 30
+        },
+        "time": 11.875,
+        "times": [
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          11.875,
+          12.5,
+          12.5,
+          12.625,
+          12.625,
+          12.625,
+          12.625,
+          12.625,
+          12.75,
+          12.75,
+          12.75,
+          12.75,
+          12.75,
+          12.75,
+          12.75,
+          12.75,
+          12.875,
+          12.875,
+          12.875,
+          12.875,
+          12.875,
+          12.875,
+          12.875,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13.125,
+          13.125,
+          13.125,
+          13.125,
+          13.25,
+          13.25,
+          13.25,
+          13.25,
+          13.25,
+          13.375,
+          13.375,
+          13.375,
+          13.375,
+          13.375,
+          13.375,
+          13.5,
+          13.5,
+          13.5,
+          13.5,
+          13.5,
+          13.5,
+          13.5,
+          13.625,
+          13.625,
+          13.625,
+          13.625,
+          13.625,
+          13.75,
+          13.75,
+          13.75,
+          13.75,
+          13.75,
+          13.75,
+          13.875,
+          13.875,
+          13.875,
+          13.875,
+          13.875,
+          13.875,
+          13.875,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14.125,
+          14.125,
+          15.25
+        ],
+        "fontPx": 25,
+        "floorPx": 28,
+        "seconds": 4.5,
+        "elements": [
+          {
+            "selector": "#s4-composer > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "What do you want to say?",
+            "fontPx": 25,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-dials > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Tone",
+            "fontPx": 25,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-dials > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Length",
+            "fontPx": 25,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-sub",
+            "text": "One message for every email in the sheet. It goes into the sheet's draft columns.",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-dials > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Formal",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-dials > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Friendly",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-seg > div:nth-of-type(3)",
+            "text": "Direct",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-dials > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Short",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "div.s4-dials > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Medium",
+            "fontPx": 26,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s4-status",
+            "text": "Added to 200 emails in sheet 1.",
+            "fontPx": 26,
+            "time": 15.25,
+            "seconds": 1.125
+          },
+          {
+            "selector": "#s4-btn",
+            "text": "Draft for sheet 1 (200 emails)",
+            "fontPx": 26.66,
+            "time": 11.875,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(1)",
+            "text": "I",
+            "fontPx": 27,
+            "time": 12.5,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(3)",
+            "text": "b",
+            "fontPx": 27,
+            "time": 12.5,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(4)",
+            "text": "u",
+            "fontPx": 27,
+            "time": 12.625,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(5)",
+            "text": "i",
+            "fontPx": 27,
+            "time": 12.625,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(6)",
+            "text": "l",
+            "fontPx": 27,
+            "time": 12.625,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(7)",
+            "text": "d",
+            "fontPx": 27,
+            "time": 12.625,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(9)",
+            "text": "b",
+            "fontPx": 27,
+            "time": 12.625,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(10)",
+            "text": "o",
+            "fontPx": 27,
+            "time": 12.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(11)",
+            "text": "o",
+            "fontPx": 27,
+            "time": 12.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(12)",
+            "text": "k",
+            "fontPx": 27,
+            "time": 12.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(13)",
+            "text": "i",
+            "fontPx": 27,
+            "time": 12.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(14)",
+            "text": "n",
+            "fontPx": 27,
+            "time": 12.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(15)",
+            "text": "g",
+            "fontPx": 27,
+            "time": 12.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(17)",
+            "text": "w",
+            "fontPx": 27,
+            "time": 12.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(18)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 12.75,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(19)",
+            "text": "b",
+            "fontPx": 27,
+            "time": 12.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(20)",
+            "text": "s",
+            "fontPx": 27,
+            "time": 12.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(21)",
+            "text": "i",
+            "fontPx": 27,
+            "time": 12.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(22)",
+            "text": "t",
+            "fontPx": 27,
+            "time": 12.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(23)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 12.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(24)",
+            "text": "s",
+            "fontPx": 27,
+            "time": 12.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(26)",
+            "text": "f",
+            "fontPx": 27,
+            "time": 12.875,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(27)",
+            "text": "o",
+            "fontPx": 27,
+            "time": 13,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(28)",
+            "text": "r",
+            "fontPx": 27,
+            "time": 13,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(30)",
+            "text": "b",
+            "fontPx": 27,
+            "time": 13,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(31)",
+            "text": "a",
+            "fontPx": 27,
+            "time": 13,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(32)",
+            "text": "k",
+            "fontPx": 27,
+            "time": 13,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(33)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(34)",
+            "text": "r",
+            "fontPx": 27,
+            "time": 13,
+            "seconds": 3.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(35)",
+            "text": "i",
+            "fontPx": 27,
+            "time": 13.125,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(36)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13.125,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(37)",
+            "text": "s",
+            "fontPx": 27,
+            "time": 13.125,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(40)",
+            "text": "a",
+            "fontPx": 27,
+            "time": 13.125,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(41)",
+            "text": "n",
+            "fontPx": 27,
+            "time": 13.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(42)",
+            "text": "d",
+            "fontPx": 27,
+            "time": 13.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(44)",
+            "text": "I",
+            "fontPx": 27,
+            "time": 13.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(46)",
+            "text": "d",
+            "fontPx": 27,
+            "time": 13.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(48)",
+            "text": "l",
+            "fontPx": 27,
+            "time": 13.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(49)",
+            "text": "i",
+            "fontPx": 27,
+            "time": 13.375,
+            "seconds": 3
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(50)",
+            "text": "k",
+            "fontPx": 27,
+            "time": 13.375,
+            "seconds": 3
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(51)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13.375,
+            "seconds": 3
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(53)",
+            "text": "t",
+            "fontPx": 27,
+            "time": 13.375,
+            "seconds": 3
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(54)",
+            "text": "o",
+            "fontPx": 27,
+            "time": 13.375,
+            "seconds": 3
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(56)",
+            "text": "o",
+            "fontPx": 27,
+            "time": 13.375,
+            "seconds": 3
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(57)",
+            "text": "f",
+            "fontPx": 27,
+            "time": 13.5,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(58)",
+            "text": "f",
+            "fontPx": 27,
+            "time": 13.5,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(59)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13.5,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(60)",
+            "text": "r",
+            "fontPx": 27,
+            "time": 13.5,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(62)",
+            "text": "a",
+            "fontPx": 27,
+            "time": 13.5,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(64)",
+            "text": "f",
+            "fontPx": 27,
+            "time": 13.5,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(65)",
+            "text": "r",
+            "fontPx": 27,
+            "time": 13.5,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(66)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13.625,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(67)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13.625,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(69)",
+            "text": "r",
+            "fontPx": 27,
+            "time": 13.625,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(70)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13.625,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(71)",
+            "text": "v",
+            "fontPx": 27,
+            "time": 13.625,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(72)",
+            "text": "i",
+            "fontPx": 27,
+            "time": 13.75,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(73)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13.75,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(74)",
+            "text": "w",
+            "fontPx": 27,
+            "time": 13.75,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(76)",
+            "text": "o",
+            "fontPx": 27,
+            "time": 13.75,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(77)",
+            "text": "f",
+            "fontPx": 27,
+            "time": 13.75,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(79)",
+            "text": "t",
+            "fontPx": 27,
+            "time": 13.75,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(80)",
+            "text": "h",
+            "fontPx": 27,
+            "time": 13.875,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(81)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 13.875,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(82)",
+            "text": "i",
+            "fontPx": 27,
+            "time": 13.875,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(83)",
+            "text": "r",
+            "fontPx": 27,
+            "time": 13.875,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(85)",
+            "text": "o",
+            "fontPx": 27,
+            "time": 13.875,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(86)",
+            "text": "r",
+            "fontPx": 27,
+            "time": 13.875,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(87)",
+            "text": "d",
+            "fontPx": 27,
+            "time": 13.875,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(88)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 14,
+            "seconds": 2.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(89)",
+            "text": "r",
+            "fontPx": 27,
+            "time": 14,
+            "seconds": 2.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(90)",
+            "text": "i",
+            "fontPx": 27,
+            "time": 14,
+            "seconds": 2.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(91)",
+            "text": "n",
+            "fontPx": 27,
+            "time": 14,
+            "seconds": 2.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(92)",
+            "text": "g",
+            "fontPx": 27,
+            "time": 14,
+            "seconds": 2.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(94)",
+            "text": "p",
+            "fontPx": 27,
+            "time": 14,
+            "seconds": 2.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(95)",
+            "text": "a",
+            "fontPx": 27,
+            "time": 14,
+            "seconds": 2.375
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(96)",
+            "text": "g",
+            "fontPx": 27,
+            "time": 14.125,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#s4-type > span:nth-of-type(97)",
+            "text": "e",
+            "fontPx": 27,
+            "time": 14.125,
+            "seconds": 2.25
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"I b u i l d b o o k i n g w e b s i t e s f o r b a k e r...\" (78 words) is on screen 3.90 s (±0.01 s), under its 17.92 s floor: hold it about 0.5 s + 0.3 s a word (23.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "I b u i l d b o o k i n g w e b s i t e s f o r b a k e r i e s , a n d I ' d l i k e t o o f f e r a f r e e r e v i e w o f t h e i r o r d e r i n g p a g e .",
+        "selector": "#s4-type",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 174,
+          "y": 389.78,
+          "width": 31.410000000000025,
+          "height": 33
+        },
+        "time": 12.469,
+        "words": 78,
+        "seconds": 3.898,
+        "floorSeconds": 17.925
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"A free look at your ordering page\" (7 words) is on screen 1.56 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "A free look at your ordering page",
+        "selector": "div.s4-subject",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 1016.97,
+          "y": 141,
+          "width": 534.81,
+          "height": 52
+        },
+        "time": 14.805,
+        "words": 7,
+        "seconds": 1.563,
+        "floorSeconds": 1.95
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"I build booking websites for bakeries, and I'd like to of...\" (19 words) is on screen 1.56 s (±0.01 s), under its 4.65 s floor: hold it about 0.5 s + 0.3 s a word (6.20 s here) before it leaves or changes; see references/motion.md.",
+        "text": "I build booking websites for bakeries, and I'd like to offer you a free review of your ordering page.",
+        "selector": "div.s4-body > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 1016.97,
+          "y": 329.84,
+          "width": 763.3900000000001,
+          "height": 90.84999999999997
+        },
+        "time": 14.805,
+        "words": 19,
+        "seconds": 1.563,
+        "floorSeconds": 4.65
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Would you be open to a quick reply with a good time to lo...\" (16 words) is on screen 1.56 s (±0.01 s), under its 3.97 s floor: hold it about 0.5 s + 0.3 s a word (5.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Would you be open to a quick reply with a good time to look at it?",
+        "selector": "div.s4-body > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 1016.97,
+          "y": 447.53,
+          "width": 760.6299999999999,
+          "height": 90.85000000000002
+        },
+        "time": 14.805,
+        "words": 16,
+        "seconds": 1.563,
+        "floorSeconds": 3.975
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"If this isn't relevant, just reply and I won't follow up.\" (11 words) is on screen 1.56 s (±0.01 s), under its 2.85 s floor: hold it about 0.5 s + 0.3 s a word (3.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "If this isn't relevant, just reply and I won't follow up.",
+        "selector": "#s4-optout",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 1016.97,
+          "y": 565.22,
+          "width": 654.98,
+          "height": 43
+        },
+        "time": 14.805,
+        "words": 11,
+        "seconds": 1.563,
+        "floorSeconds": 2.85
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Added to 200 emails in sheet 1.\" (7 words) is on screen 1.23 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Added to 200 emails in sheet 1.",
+        "selector": "#s4-status",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 153,
+          "y": 780.78,
+          "width": 383.73,
+          "height": 31
+        },
+        "time": 15.141,
+        "words": 7,
+        "seconds": 1.227,
+        "floorSeconds": 1.95
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"O u t r e a c h P e r s o n a l i z e r\" (20 words) is on screen 3.36 s (±0.01 s), under the 4.88 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "O u t r e a c h P e r s o n a l i z e r",
+        "selector": "#s5-name",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 417.61,
+          "y": 508.5,
+          "width": 215.30999999999995,
+          "height": 126
+        },
+        "time": 16.641,
+        "words": 20,
+        "seconds": 3.363,
+        "floorSeconds": 4.875
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"You browse.\" (2 words) is on screen 1.96 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "You browse.",
+        "selector": "#s5-a",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 595.81,
+          "y": 668.5,
+          "width": 311.03,
+          "height": 65
+        },
+        "time": 18.039,
+        "words": 2,
+        "seconds": 1.965,
+        "floorSeconds": 2
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"It keeps the . list\" (4 words) is on screen 1.20 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "It keeps the . list",
+        "selector": "#s5-b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s5.html",
+        "bbox": {
+          "x": 932.84,
+          "y": 668.5,
+          "width": 391.33000000000004,
+          "height": 65
+        },
+        "time": 18.805,
+        "words": 4,
+        "seconds": 1.199,
+        "floorSeconds": 2
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 160
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

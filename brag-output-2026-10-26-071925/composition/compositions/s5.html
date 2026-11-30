@@ -1,0 +1,91 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    .s5-wrap {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 34px;
+    }
+    .s5-icon {
+      width: 128px;
+      height: 128px;
+      border-radius: 28px;
+      background: var(--color-ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .s5-dot {
+      position: absolute;
+      right: 14px;
+      top: 14px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #2ec4a0;
+      border: 4px solid var(--color-ink);
+    }
+    .s5-name {
+      font-size: 104px;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      color: var(--color-ink);
+    }
+    .s5-name span {
+      display: inline-block;
+    }
+    .s5-lines {
+      display: flex;
+      gap: 26px;
+      font-size: 54px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--color-ink-soft);
+    }
+    .s5-lines em {
+      font-style: normal;
+      color: var(--color-accent);
+    }
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1920" data-height="1080">
+    <div class="s5-wrap">
+      <div id="s5-icon" class="s5-icon">
+        <svg width="74" height="54" viewBox="0 0 30 22" aria-hidden="true"><rect x="2" y="2" width="26" height="18" rx="3" fill="none" stroke="#ffffff" stroke-width="2.6" /><path d="M3 4 L15 13 L27 4" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round" /></svg>
+        <div class="s5-dot"></div>
+      </div>
+      <div id="s5-name" class="s5-name">Outreach Personalizer</div>
+      <div class="s5-lines">
+        <div id="s5-a">You browse.</div>
+        <div id="s5-b">It keeps the <em>list</em>.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Letters of the name, split once at build time.
+    const name = document.getElementById("s5-name");
+    const letters = [...name.textContent].map((ch) => {
+      const s = document.createElement("span");
+      s.textContent = ch === " " ? " " : ch;
+      return s;
+    });
+    name.textContent = "";
+    letters.forEach((s) => name.appendChild(s));
+
+    // "Outreach Personalizer." (0.2s): the mark, then the name letter by letter.
+    tl.fromTo("#s5-icon", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.5, ease: "expo.out" }, 0.05);
+    tl.fromTo(letters, { opacity: 0.0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, stagger: 0.03, ease: "power4.out" }, 0.2);
+    // "You browse." (1.61s) and "It keeps the list." (2.35s): each lands on its word, then holds still.
+    tl.fromTo("#s5-a", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 1.61);
+    tl.fromTo("#s5-b", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 2.35);
+    window.__timelines["s5"] = tl;
+  </script>
+</template>

@@ -57,7 +57,7 @@
     }
     .s4-note {
       margin-top: 24px;
-      font-size: 24px;
+      font-size: 27px;
       color: var(--color-ink-soft);
     }
     .s4-folder {
@@ -107,7 +107,7 @@
     }
     .s4-file-meta {
       margin-left: auto;
-      font-size: 23px;
+      font-size: 26px;
       color: var(--color-ink-soft);
     }
   </style>
@@ -152,18 +152,18 @@
     // "it saves itself to your Downloads folder": the file lifts out and flies to the folder.
     // beat-locked: lands at local 2.03s = 22.93s (strong cue), with the bell.
     tl.fromTo("#s4-file", { x: 212, y: 470, scale: 0.6, opacity: 0 }, { x: 212, y: 420, scale: 0.9, opacity: 1, duration: 0.35, ease: "power3.out" }, 1.25);
-    tl.fromTo("#s4-file", { x: 212, y: 420, scale: 0.9 }, { x: 1092, y: 368, scale: 1, duration: 0.43, ease: "power3.inOut" }, 1.6);
+    tl.fromTo("#s4-file", { x: 212, y: 420, scale: 0.9 }, { immediateRender: false, x: 1092, y: 368, scale: 1, duration: 0.43, ease: "power3.inOut" }, 1.6);
     tl.fromTo("#s4-folder", { scale: 1 }, { scale: 1.015, duration: 0.12, ease: "power2.out" }, 2.03);
-    tl.fromTo("#s4-folder", { scale: 1.015 }, { scale: 1, duration: 0.35, ease: "power3.out" }, 2.15);
+    tl.fromTo("#s4-folder", { scale: 1.015 }, { immediateRender: false, scale: 1, duration: 0.35, ease: "power3.out" }, 2.15);
 
     // "and quietly starts the next one" (4.4s): Sheet 2, empty.
     tl.fromTo("#s4-name1", { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(6px)", duration: 0.18, ease: "power2.in" }, 4.4);
     tl.fromTo("#s4-name2", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 4.5);
     const reset = { v: 200 };
     tl.fromTo(reset, { v: 200 }, { v: 0, duration: 0.5, ease: "power2.inOut", onUpdate: () => { document.getElementById("s4-count").textContent = String(Math.round(reset.v)); } }, 4.4);
-    tl.fromTo("#s4-fill", { scaleX: 1 }, { scaleX: 0, duration: 0.5, ease: "power2.inOut" }, 4.4);
+    tl.fromTo("#s4-fill", { scaleX: 1 }, { immediateRender: false, scaleX: 0, duration: 0.5, ease: "power2.inOut" }, 4.4);
 
-    tl.fromTo(["#s4-card", "#s4-folder", "#s4-file"], { opacity: 1, filter: "blur(0px)" }, { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, 5.85);
+    tl.fromTo(["#s4-card", "#s4-folder", "#s4-file"], { opacity: 1, filter: "blur(0px)" }, { immediateRender: false, opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, 5.85);
     window.__timelines["s4"] = tl;
   </script>
 </template>
